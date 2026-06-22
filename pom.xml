@@ -8,7 +8,7 @@
     mvn clean compile exec:java -Dexec.mainClass=com.example.HelloWorld
 
     Jenkins Build Goal:
-    clean compile exec:java -Dexec.mainClass=com.example.HelloWorld
+    clean compile exec:java -Dexec.mainClass=com.example.HelloWorld no
           clean install exec:java -Dexec.mainClass=com.example.App
     -->
 
