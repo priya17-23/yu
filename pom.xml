@@ -9,6 +9,7 @@
 
     Jenkins Build Goal:
     clean compile exec:java -Dexec.mainClass=com.example.HelloWorld
+          clean install exec:java -Dexec.mainClass=com.example.App
     -->
 
     <modelVersion>4.0.0</modelVersion>
